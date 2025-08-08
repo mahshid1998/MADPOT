@@ -1,0 +1,14 @@
+torch>=2.4.1
+torchvision>=0.19.1
+numpy>=1.19.2
+scipy>=1.5.2
+kornia>=0.6.1
+pandas>=1.1.3
+opencv-python
+Pillow
+tqdm
+ftfy
+regex
+wandb
+torchmetrics
+monai
